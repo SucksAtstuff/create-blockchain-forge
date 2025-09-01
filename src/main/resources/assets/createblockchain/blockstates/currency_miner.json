@@ -1,5 +1,13 @@
 {
   "variants": {
-    "": { "model": "createblockchain:block/currency_miner" }
+    "facing=north,powered=false": { "model": "createblockchain:block/currency_miner_custom" },
+    "facing=east,powered=false":  { "model": "createblockchain:block/currency_miner_custom", "y": 90 },
+    "facing=south,powered=false": { "model": "createblockchain:block/currency_miner_custom", "y": 180 },
+    "facing=west,powered=false":  { "model": "createblockchain:block/currency_miner_custom", "y": 270 },
+
+    "facing=north,powered=true": { "model": "createblockchain:block/currency_miner_custom" },
+    "facing=east,powered=true":  { "model": "createblockchain:block/currency_miner_custom", "y": 90 },
+    "facing=south,powered=true": { "model": "createblockchain:block/currency_miner_custom", "y": 180 },
+    "facing=west,powered=true":  { "model": "createblockchain:block/currency_miner_custom", "y": 270 }
   }
 }
