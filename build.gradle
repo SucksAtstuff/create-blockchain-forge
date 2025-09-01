@@ -137,6 +137,11 @@ repositories {
         name = "Jozufozu Maven"
         url = "https://maven.jozufozu.com/"
     }
+    maven {
+        // location of the maven that hosts JEI files since January 2023
+        name = "Jared's maven"
+        url = "https://maven.blamejared.com/"
+    }
     mavenCentral()
 }
 
@@ -144,16 +149,16 @@ dependencies {
     // Forge
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 
-    // Optional mod dependencies
-    // compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
-    // localRuntime "mezz.jei:jei-${minecraft_version}-forge:${jei_version}"
-
-    // Modrinth mods (ensure Forge compatibility)
+    // JEI
+    compileOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"))
+    compileOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-forge-api:${jei_version}"))
+    runtimeOnly(fg.deobf("mezz.jei:jei-${minecraft_version}-forge:${jei_version}"))
+    // Other Modrinth dependencies
     implementation fg.deobf("maven.modrinth:numismatics:wjKJbg4D")
     implementation fg.deobf("maven.modrinth:create:JjPQsQVw")
     implementation fg.deobf("maven.modrinth:createaddition:SecVSw22")
-
 }
+
 
 
 // This block of code expands all declared replace properties in the specified resource targets.

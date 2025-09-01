@@ -8,6 +8,7 @@
   "createblockchain.configuration.section.createblockchain.common.toml.title": "Create: Blockchain Configs",
 
   "block.createblockchain.currency_miner": "Currency Miner",
+  "block.createblockchain.currency_miner": "Currency Miner",
 
   "goggle.createblockchain.info.header": "Currency Miner",
   "goggle.createblockchain.info.usage": "Receiving",
